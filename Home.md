@@ -71,8 +71,8 @@
 
 ##Prácticas
 
-* Práctica 1 [pdf]() 
-* Práctica 2 [pdf]() 
+* Práctica 1 []() 
+* Práctica 2 []() 
 * Práctica 3 
 
 ## Evaluación
