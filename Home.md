@@ -71,7 +71,7 @@
 
 ##Prácticas
 
-* Práctica 1 []() 
+* Práctica 1 [pdf](https://github.com/capedrazab/pc-20202/blob/master/practica1.pdf) 
 * Práctica 2 []() 
 * Práctica 3 
 
