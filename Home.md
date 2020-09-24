@@ -71,7 +71,7 @@
 
 ## Prácticas
 
-* Práctica 1 [pdf](https://github.com/capedrazab/pc-20202/blob/master/practica1.pdf) 
+* Práctica 1 [pdf](https://github.com/capedrazab/pc-20202/blob/master/practica1.pdf) Entrega: 8 de octubre 2020
 * Práctica 2 []() 
 * Práctica 3 
 
