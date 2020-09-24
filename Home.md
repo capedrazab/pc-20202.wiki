@@ -63,13 +63,13 @@
 * CUDA by example. Sanders Jason, Kandrot Edward. Editorial Addison Wesley. 2011.
 * Parallel Programming. Rauber Thomas, Rnger Gudula. Editorial Springer. 2010.
 
-##Otros
+## Otros
 * Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20202/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
 * Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20202/blob/master/threads_posix.ipynb)  
 * Notebook de paralelización con OpenMP - pi [ipynb](https://github.com/capedrazab/pc-20202/blob/master/openMP.ipynb)
 * Instrucciones para instalar openMPI [text](https://github.com/capedrazab/pc-20202/blob/master/MPI_configurar-cluster-cloud.txt) 
 
-##Prácticas
+## Prácticas
 
 * Práctica 1 [pdf](https://github.com/capedrazab/pc-20202/blob/master/practica1.pdf) 
 * Práctica 2 []() 
